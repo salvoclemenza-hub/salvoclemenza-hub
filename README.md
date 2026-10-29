@@ -4,7 +4,7 @@
 
 **Full-stack + IoT engineer — I bring AI into production, from firmware to the cloud.**
 
-I started from real problems, in the field. I learned to fix them, measure them, automate them — today I solve them with software, IoT and AI. Five systems in production prove it: some have been running in the field for two years, on unstable networks and cheap sensors.
+I started from real problems, in the field. I learned to fix them, measure them, automate them — today I solve them with software, IoT and AI. Five systems in production prove it: some have been running in the field since 2024, on unstable networks and cheap sensors.
 
 I come from the field, not from code: pruning → hardware repair → e-commerce → logistics → IoT → AI integration. Every step brought me closer to where real problems actually get solved.
 
@@ -14,7 +14,7 @@ I come from the field, not from code: pruning → hardware repair → e-commerce
 
 - **[Madonnina / SAIA](https://salvoclemenza.dev/progetti/madonnina)** — IoT irrigation system, in production 24/7 since 2024: 10 field units, 35 zones, 3 pumps. Arduino firmware → MQTT → cloud → dashboard, exactly where the network drops and sensors are cheap.
 - **[Food traceability](https://salvoclemenza.dev/progetti/tracciabilita)** — a batch graph over a 15,000-row Google Sheet: starting from a suspect lot, it finds the linked lots and the exposed customers.
-- **[External project · confidential client](https://salvoclemenza.dev/progetti/progetto-esterno)** — 5 structural bugs in the TinyGSM library, found by reading ~30,000 lines of source. From daily fix-on-fix to 60 days of stability.
+- **[External project · confidential client](https://salvoclemenza.dev/progetti/progetto-esterno)** — 5 structural problems in how the firmware drove the cellular modem and MQTT (TinyGSM, PubSubClient), found by reading ~30,000 lines of source. From daily fix-on-fix to 60 days of stability. One of them is in [a public write-up](https://github.com/salvoclemenza-hub/tinygsm-sim7080-multi-imsi-notes).
 - **[Dev-team agenda](https://salvoclemenza.dev/progetti/agenda)** — internal tool with propose-then-apply database writes via Claude Code: 4 roles, Postgres + RLS, Next.js viewer. Verified result: −33.5% phantom backlog.
 - **[IWA](https://salvoclemenza.dev/progetti/iwa)** — RAG chatbot in production: 3-agent pipeline (router → knowledge → responder), 260+ indexed chunks, an installer built for a non-technical team.
 
@@ -30,7 +30,7 @@ ai/agents           Anthropic SDK · Claude Code (custom skills, agents, hooks, 
 
 ## How I work
 
-When 4 consecutive fixes over 4 days failed to stabilize a client's firmware at the edge of cellular coverage, I stopped the fix-on-fix loop and read everything: the SIM7080G modem manual (379 pages), TinyGSM, PubSubClient — about 30,000 lines. Five structural bugs surfaced that the logs couldn't show: PDP context handling, false positives in the connection check, race conditions in the MQTT sentinels. After the fix, the system holds.
+When 4 consecutive fixes over 4 days failed to stabilize a client's firmware at the edge of cellular coverage, I stopped the fix-on-fix loop and read everything: the SIM7080G modem manual (379 pages), TinyGSM, PubSubClient — about 30,000 lines. Five structural problems surfaced in how the firmware used them, invisible in the logs: PDP context handling, false positives in the connection check, race conditions in the MQTT sentinels. After the fix, the system holds.
 
 Three rules that follow from it:
 
@@ -49,7 +49,7 @@ Three rules that follow from it:
 <summary>Technical trivia</summary>
 
 - 200+ certified flight hours (EASA drone, Open A1/A3), used for scouting sites
-- 10 IoT field units in production, some at the network edge for two years with no manual intervention
+- 10 IoT field units in production, some at the network edge since 2024 with no manual intervention
 - Restoring vintage motorcycles (since 2022) — my physical-diagnostics gym
 - Parametric 3D printing with Klipper on Raspberry Pi
 - Volumetric / order-flow trading as a technical curiosity
@@ -62,9 +62,9 @@ Three rules that follow from it:
 
 [English](#salvatore-clemenza) · **Italiano**
 
-**Ingegnere full-stack + IoT — porto l'AI in produzione, dal firmware al cloud.**
+**Sviluppatore full-stack + IoT — porto l'AI in produzione, dal firmware al cloud.**
 
-Sono partito dai problemi reali, in campo. Ho imparato a ripararli, misurarli, automatizzarli — oggi li risolvo con software, IoT e AI. Cinque sistemi in esercizio lo dimostrano: alcuni girano in campo da due anni, con rete instabile e sensori economici.
+Sono partito dai problemi reali, in campo. Ho imparato a ripararli, misurarli, automatizzarli — oggi li risolvo con software, IoT e AI. Cinque sistemi in esercizio lo dimostrano: alcuni girano in campo dal 2024, con rete instabile e sensori economici.
 
 Vengo dal campo, non dal codice: potatura → riparazione hardware → e-commerce → logistica → IoT → integrazione AI. Ogni tappa mi ha avvicinato al punto dove i problemi reali si risolvono davvero.
 
@@ -74,7 +74,7 @@ Vengo dal campo, non dal codice: potatura → riparazione hardware → e-commerc
 
 - **[Madonnina / SAIA](https://salvoclemenza.dev/progetti/madonnina)** — impianto irriguo IoT in produzione 24/7 dal 2024: 10 centraline, 35 settori, 3 pompe. Firmware Arduino → MQTT → cloud → dashboard, lì dove la rete cade e i sensori costano poco.
 - **[Tracciabilità alimentare](https://salvoclemenza.dev/progetti/tracciabilita)** — un grafo dei lotti su un Google Sheet da 15.000 righe: da un lotto sospetto trova i lotti collegati e i clienti esposti.
-- **[Progetto esterno · cliente riservato](https://salvoclemenza.dev/progetti/progetto-esterno)** — 5 bug strutturali nella libreria TinyGSM, trovati leggendo ~30.000 righe di sorgente. Da fix-on-fix giornaliero a 60 giorni di stabilità.
+- **[Progetto esterno · cliente riservato](https://salvoclemenza.dev/progetti/progetto-esterno)** — 5 problemi strutturali nel modo in cui il firmware pilotava modem cellulare e MQTT (TinyGSM, PubSubClient), trovati leggendo ~30.000 righe di sorgente. Da fix-on-fix giornaliero a 60 giorni di stabilità. Uno è raccontato in [una nota pubblica](https://github.com/salvoclemenza-hub/tinygsm-sim7080-multi-imsi-notes).
 - **[Agenda team sviluppo](https://salvoclemenza.dev/progetti/agenda)** — gestionale interno con scrittura DB propose-then-apply via Claude Code: 4 ruoli, Postgres + RLS, viewer Next.js. Risultato verificato: −33,5% di backlog fantasma.
 - **[IWA](https://salvoclemenza.dev/progetti/iwa)** — chatbot RAG in produzione: pipeline a 3 agenti (router → knowledge → responder), 260+ chunk indicizzati, installer pensato per un team non tecnico.
 
@@ -90,7 +90,7 @@ ai/agenti           Anthropic SDK · Claude Code (skill, agenti, hook, eval auto
 
 ### Come lavoro
 
-Quando 4 fix consecutivi in 4 giorni non hanno fatto convergere il firmware di un cliente al limite della copertura cellulare, ho fermato il pattern fix-on-fix e ho letto tutto: il manuale del modem SIM7080G (379 pagine), TinyGSM, PubSubClient — circa 30.000 righe. Sono usciti 5 bug strutturali che dai log non si vedevano: gestione del contesto PDP, falsi positivi nel check di connessione, race condition nelle sentinelle MQTT. Dopo il fix il sistema regge.
+Quando 4 fix consecutivi in 4 giorni non hanno fatto convergere il firmware di un cliente al limite della copertura cellulare, ho fermato il pattern fix-on-fix e ho letto tutto: il manuale del modem SIM7080G (379 pagine), TinyGSM, PubSubClient — circa 30.000 righe. Sono usciti 5 problemi strutturali nel modo in cui il firmware le usava, invisibili nei log: gestione del contesto PDP, falsi positivi nel check di connessione, race condition nelle sentinelle MQTT. Dopo il fix il sistema regge.
 
 Tre regole che ne derivano:
 
@@ -109,7 +109,7 @@ Tre regole che ne derivano:
 <summary>Trivia tecnica</summary>
 
 - 200+ ore di volo certificate (drone EASA Open A1/A3), usate per lo scouting degli impianti
-- 10 centraline IoT in produzione, alcune al limite della rete da due anni senza interventi manuali
+- 10 centraline IoT in produzione, alcune al limite della rete dal 2024 senza interventi manuali
 - Restauro di moto storiche (dal 2022) — la mia palestra di diagnostica fisica
 - Stampa 3D parametrica con Klipper su Raspberry Pi
 - Trading volumetrico / order flow come curiosità tecnica
